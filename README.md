@@ -1,6 +1,6 @@
 # Hi, I'm Varad 👋
 
-🎓 **B.Tech IT Student**
+🎓 **B.Tech CSE (AIDS) Student**
 💻 **Interested in Software Development, DSA & Backend Development**
 🚀 **Currently building projects and improving my problem-solving skills**
 
